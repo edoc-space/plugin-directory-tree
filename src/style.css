@@ -1,0 +1,162 @@
+.markdown-directory-tree__header {
+  position: relative;
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 16px 0 86px;
+  border-bottom: 1px solid var(--color-line);
+  background: linear-gradient(180deg, #fbfcfe 0%, #eef3f8 100%);
+  box-sizing: border-box;
+}
+
+.markdown-directory-tree__window-controls {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  display: flex;
+  gap: 7px;
+  transform: translateY(-50%);
+}
+
+.markdown-directory-tree__window-controls span {
+  width: 11px;
+  height: 11px;
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.08);
+}
+
+.markdown-directory-tree__window-controls span:nth-child(1) {
+  background: #ff6159;
+}
+
+.markdown-directory-tree__window-controls span:nth-child(2) {
+  background: #ffbd2e;
+}
+
+.markdown-directory-tree__window-controls span:nth-child(3) {
+  background: #29c840;
+}
+
+.markdown-directory-tree__title {
+  min-width: 0;
+  max-width: 100%;
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.markdown-component--directory-tree {
+  width: 100%;
+  margin: 0 0 var(--spacing-4);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+}
+
+.markdown-directory-tree__description,
+.markdown-directory-tree__state {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.markdown-directory-tree__content {
+  display: grid;
+  gap: var(--spacing-3);
+  padding: var(--spacing-5);
+}
+
+.markdown-directory-tree__state--error {
+  color: var(--color-danger);
+}
+
+.markdown-directory-tree__body {
+  overflow-x: auto;
+}
+
+.markdown-directory-tree__list {
+  min-width: max-content;
+  display: grid;
+  gap: 1px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.markdown-directory-tree__list .markdown-directory-tree__list {
+  margin: 2px 0 2px 13px;
+  padding-left: 11px;
+  border-left: 1px solid var(--color-line);
+}
+
+.markdown-directory-tree__item {
+  color: var(--color-muted);
+}
+
+.markdown-directory-tree__row {
+  min-height: 28px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 7px;
+  border-radius: var(--radius-sm);
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+summary.markdown-directory-tree__row {
+  cursor: pointer;
+}
+
+summary.markdown-directory-tree__row::marker {
+  color: var(--color-muted-2);
+}
+
+.markdown-directory-tree__row:hover {
+  background: var(--surface-panel-soft);
+}
+
+.markdown-directory-tree__item[data-node-type="directory"] > details > .markdown-directory-tree__row,
+.markdown-directory-tree__item[data-node-type="directory"] > .markdown-directory-tree__row {
+  color: var(--color-text);
+  font-weight: 800;
+}
+
+.markdown-directory-tree__icon {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+  color: var(--color-muted-2);
+}
+
+.markdown-directory-tree__item[data-node-type="directory"] > details > .markdown-directory-tree__row .markdown-directory-tree__icon,
+.markdown-directory-tree__item[data-node-type="directory"] > .markdown-directory-tree__row .markdown-directory-tree__icon {
+  color: var(--badge-primary-color);
+}
+
+.markdown-directory-tree__name {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.markdown-directory-tree__name:hover {
+  color: #256f1f;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.markdown-directory-tree__description-inline {
+  color: var(--color-muted-2);
+  font-weight: 500;
+}
